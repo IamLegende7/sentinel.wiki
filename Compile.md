@@ -12,9 +12,5 @@ cd sentinel
 
 **4.** Run the project:
 ```bash
-./bin/sentinel
-```
-or use run.sh:
-```bash
 ./run.sh
 ```
